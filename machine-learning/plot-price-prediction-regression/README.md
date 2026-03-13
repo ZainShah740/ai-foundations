@@ -29,10 +29,11 @@ The `multan_plot_prices.csv` dataset (208 rows, 15 columns) includes one categor
 
 ## Setup
 
-1. Clone the repo: git clone https://github.com/ZainShah740/ML-Regression-MultanPlotPricePrediction-Project6.git
-2. Install dependencies: pip install -r requirements.txt
-3. Open plot_price_prediction.ipynb in Jupyter to explore the model.
-4. Load the model: model = joblib.load('xgboost_plot_price_model.pkl') for predictions.
+1. Clone the repo: git clone https://github.com/ZainShah740/ai-foundations.git
+2. Move into the project folder: cd ai-foundations/machine-learning/plot-price-prediction-regression
+3. Install dependencies: pip install -r requirements.txt
+4. Open plot_price_prediction.ipynb in Jupyter to explore the model.
+5. Load the model: model = joblib.load('xgboost_plot_price_model.pkl') for predictions.
 
 ## 🤝Connect for Collaboration
 Open to discussions on ML, tech innovations, or joint projects—let’s build something impactful! 

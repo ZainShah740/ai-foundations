@@ -33,9 +33,10 @@ The predicted load line appears smoother and flatter compared to the actual valu
 
 ## Setup
 
-1. Clone the repo: git clone https://github.com/ZainShah740/ML-TimeSeries-LoadSolarForecasting-Project7.git
-2. Install dependencies: pip install -r requirements.txt
-3. Open load-solar_forecasting.ipynb in Jupyter to explore the pipeline.
+1. Clone the repo: git clone https://github.com/ZainShah740/ai-foundations.git
+2. Move into the project folder: cd ai-foundations/machine-learning/solar-load-forecasting-time-series
+3. Install dependencies: pip install -r requirements.txt
+4. Open load-solar_forecasting.ipynb in Jupyter to explore the pipeline.
 
 ## 🤝Connect for Collaboration
 Open to discussions on ML, tech innovations, or joint projects—let’s build impactful AI solutions!  

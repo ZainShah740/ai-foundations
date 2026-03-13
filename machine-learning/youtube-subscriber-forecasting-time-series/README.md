@@ -44,9 +44,10 @@ I built a Facebook Prophet model to forecast daily subscriber growth for a YouTu
 
 ## Setup
 
-1. Clone the repo: git clone https://github.com/ZainShah740/ML-TimeSeries-YouTubeSubscriberForecasting-Project8.git
-2. Install dependencies: pip install -r requirements.txt
-3. Open subscribers_forecast.ipynb in Jupyter to run and explore the model.
+1. Clone the repo: git clone https://github.com/ZainShah740/ai-foundations.git
+2. Move into the project folder: cd ai-foundations/machine-learning/youtube-subscriber-forecasting-time-series
+3. Install dependencies: pip install -r requirements.txt
+4. Open subscribers_forecast.ipynb in Jupyter to run and explore the model.
 
 ## 🤝Connect for Collaboration
 Open to discussions on time-series forecasting, tech projects, or joint projects—let’s build something impactful! 

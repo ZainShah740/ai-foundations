@@ -24,9 +24,10 @@ This project builds a Multiple Linear Regression model to predict house prices f
 
 ## Setup
 
-1. Clone the repo: git clone https://github.com/ZainShah740/ML-Regression-HousePricePrediction-Project2.git 
-2. Install dependencies: pip install -r requirements.txt  
-3. Open House_Price_Prediction.ipynb in Jupyter to run and explore the model.
+1. Clone the repo: git clone https://github.com/ZainShah740/ai-foundations.git
+2. Move into the project folder: cd ai-foundations/machine-learning/house-price-prediction-regression
+3. Install dependencies: pip install -r requirements.txt
+4. Open House_Price_Prediction.ipynb in Jupyter to run and explore the model.
 
 ## 🤝Connect for Collaboration
 Open to discussions on ML, tech innovations, or joint projects—let’s build impactful AI solutions!  

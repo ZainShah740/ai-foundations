@@ -23,11 +23,10 @@ I made a Logistic Regression model to predict whether a tumor is benign or malig
 
 ## Setup
 
-1.Clone the repo: git clone https://github.com/ZainShah740/ML-Classification-TumorPrediction-Project3.git
-
-2.Install dependencies: pip install -r requirements.txt
-
-3.Open tumor_prediction.ipynb in Jupyter to run and explore the model.
+1. Clone the repo: git clone https://github.com/ZainShah740/ai-foundations.git
+2. Move into the project folder: cd ai-foundations/machine-learning/tumor-prediction-classification
+3. Install dependencies: pip install -r requirements.txt
+4. Open tumor_prediction.ipynb in Jupyter to run and explore the model.
 
 ## 🤝Connect for Collaboration
 Open to discussions on ML, tech innovations, or joint projects—let’s build something impactful! 

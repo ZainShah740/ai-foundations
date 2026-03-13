@@ -29,9 +29,10 @@ I developed a Decision Tree Classifier to predict diabetes risk (diabetic or non
 
 ## Setup
 
-1. Clone the repo: git clone https://github.com/ZainShah740/ML-Classification-DiabetesRiskPrediction-Project5.git
-2. Install dependencies: pip install -r requirements.txt
-3. Open diabetes_prediction.ipynb in Jupyter to run and explore the model.
+1. Clone the repo: git clone https://github.com/ZainShah740/ai-foundations.git
+2. Move into the project folder: cd ai-foundations/machine-learning/diabetes-prediction-classification
+3. Install dependencies: pip install -r requirements.txt
+4. Open diabetes_prediction.ipynb in Jupyter to run and explore the model.
 
 ## 🤝Connect for Collaboration
 Open to discussions on ML, tech innovations, or joint projects—let’s build something impactful! 

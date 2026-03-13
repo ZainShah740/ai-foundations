@@ -34,9 +34,10 @@ The model perfectly captures both long-term growth and yearly seasonal peaks (su
 
 ## Setup
 
-1. Clone the repo: git clone https://github.com/ZainShah740/ML-TimeSeries-AirlinePassengerForecasting-Project9.git
-2. Install dependencies: pip install -r requirements.txt
-3. Open airmiles_forecast..ipynb in Jupyter to run and explore the model.
+1. Clone the repo: git clone https://github.com/ZainShah740/ai-foundations.git
+2. Move into the project folder: cd ai-foundations/machine-learning/airline-passenger-forecasting-time-series
+3. Install dependencies: pip install -r requirements.txt
+4. Open airline-passenger-forecasting-time-series.ipynb in Jupyter to run and explore the model.
 
 ## 🤝Connect for Collaboration
 Open to collaborations on time-series forecasting, ML systems, or joint projects—let’s build something impactful! 
